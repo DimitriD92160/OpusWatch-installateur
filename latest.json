@@ -1,11 +1,11 @@
 {
-  "version": "0.10.0",
-  "notes": "Des profils pour chacun, avec un mode enfant.\nUne page Sport : les matchs du jour, tes équipes d’abord, un rappel avant le coup d’envoi.\nL’envoi vers une Chromecast : chaînes, films, replays et enregistrements.\nLes génériques se passent d’un clic, les bandes-annonces se lisent dans la fenêtre, les voix peuvent ressortir.\nUne image fluide même sur un petit PC sans carte graphique.\nUne sauvegarde par jour, et des mises à jour qui se posent toutes seules.",
-  "pub_date": "2026-12-30T16:26:43.870Z",
+  "version": "0.10.1",
+  "notes": "Les séries ont leur onglet, juste à côté des films.\nFilms et séries gardent chacun leurs propositions, leurs genres, leur liste, et l’endroit où tu en étais.",
+  "pub_date": "2026-12-30T17:27:12.927Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYmFlQVB1R3JXYmRYR3BTVkpKTkpEU0RxZjV4VU9vOVIxNHFHYWxPRDdLaXBVMnRVaytpRG9KYzdVWnlRQ3JuNG9vakFaUDNTclhkdW1teTRvb0NFWGw0TEJPNWgzOUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ3MDQ2CWZpbGU6T3B1c1dhdGNoXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCkptMmtQTWJJbWs2QVhIU2x2WHkrNTVTSWlzZjh0TmJVUWcxc2F2bUlabDRuQTBvN3dWNWhzZ0U5eXVYc3JHeEVwK2RkRnJ1SVlubXlnVjF1T0ZZSkN3PT0K",
-      "url": "https://raw.githubusercontent.com/DimitriD92160/OpusWatch-installateur/main/OpusWatch_0.10.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYmFlQVB1R3JXYlZtcG1Jak5uR1JkM0l5ZW5ic2xxT2RjcFJ2cVJiWkVrWFdTMEV1SUY5bDdnVVBENjRtZTlWMVVENXFvWlJUd2FnaVY1dHF1QVZERkErbmdDc1dvaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ5NzM1CWZpbGU6T3B1c1dhdGNoXzAuMTAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4xCllkY0g1UXE4QXZmUUhzVkNMVk1QblBSdWQ0MEZwNGxSQlZ4WXNqS1gwWjY4dDRTNnFCWHRJaTRZL3M1S1BTSk9sOGYzZUppU21qVjgrUmFrZjJPcUNRPT0K",
+      "url": "https://raw.githubusercontent.com/DimitriD92160/OpusWatch-installateur/main/OpusWatch_0.10.1_x64-setup.exe"
     }
   }
 }

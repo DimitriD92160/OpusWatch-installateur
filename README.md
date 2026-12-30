@@ -6,7 +6,7 @@ OpusWatch ne fournit aucune chaîne : il lit les sources auxquelles tu as droit.
 
 ## Installer
 
-**[Télécharger OpusWatch 0.10.0](https://github.com/DimitriD92160/OpusWatch-installateur/raw/main/OpusWatch_0.10.0_x64-setup.exe)** (39 Mo, Windows 10 ou 11, 64 bits)
+**[Télécharger OpusWatch 0.10.1](https://github.com/DimitriD92160/OpusWatch-installateur/raw/main/OpusWatch_0.10.1_x64-setup.exe)** (39 Mo, Windows 10 ou 11, 64 bits)
 
 Au premier lancement, Windows prévient qu’il ne connaît pas encore l’éditeur : choisis « Informations complémentaires », puis « Exécuter quand même ».
 

@@ -1,11 +1,11 @@
 {
-  "version": "0.10.1",
-  "notes": "Les séries ont leur onglet, juste à côté des films.\nFilms et séries gardent chacun leurs propositions, leurs genres, leur liste, et l’endroit où tu en étais.",
-  "pub_date": "2026-12-30T17:27:12.927Z",
+  "version": "0.11.0",
+  "notes": "Le match en chiffres, en direct, à côté de l’image : score, buts, possession, tirs, cartons.\nLa page Sport montre aussi les scores, et un bouton les cache quand tu veux garder la surprise.\nPour les activer : Réglages, puis Sport. La clé est gratuite.\nSur un PC modeste, les pages Films, Ce soir et Sport demandent bien moins au processeur.\nAvec un seul écran, sauter loin dans un replay marche maintenant à tous les coups.",
+  "pub_date": "2026-12-30T22:19:49.884Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYmFlQVB1R3JXYlZtcG1Jak5uR1JkM0l5ZW5ic2xxT2RjcFJ2cVJiWkVrWFdTMEV1SUY5bDdnVVBENjRtZTlWMVVENXFvWlJUd2FnaVY1dHF1QVZERkErbmdDc1dvaEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQ5NzM1CWZpbGU6T3B1c1dhdGNoXzAuMTAuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4xCllkY0g1UXE4QXZmUUhzVkNMVk1QblBSdWQ0MEZwNGxSQlZ4WXNqS1gwWjY4dDRTNnFCWHRJaTRZL3M1S1BTSk9sOGYzZUppU21qVjgrUmFrZjJPcUNRPT0K",
-      "url": "https://raw.githubusercontent.com/DimitriD92160/OpusWatch-installateur/main/OpusWatch_0.10.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYmFlQVB1R3JXYmUrL2tTa0JKUXNMMlU4aHlYS2w0N3gwelFBSXZZN0o1b1FFNmtOYlk2VXhBQkdNRXdwUDZGR0VDbzdVdTlpR3BtYUltZkt4cDBtSDhEUGk4VlVpc0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY4NzkwCWZpbGU6T3B1c1dhdGNoXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCnRndGRzcktnUW5wWDJTdUllT1E0NXgwbk9sR2dkdnVOcmFqbTBSQUUyNlFtZkMza2cwN0UwNTZBSnU3OUhySUJSaE9NQTQ3UzdYbVRpNGt3ZWJTL0F3PT0K",
+      "url": "https://raw.githubusercontent.com/DimitriD92160/OpusWatch-installateur/main/OpusWatch_0.11.0_x64-setup.exe"
     }
   }
 }
